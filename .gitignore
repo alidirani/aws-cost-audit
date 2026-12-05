@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+report.md
+report.json
